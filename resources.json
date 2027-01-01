@@ -1,0 +1,574 @@
+{
+  "version": "1.0",
+  "updated": "2027-01-01",
+  "note": "You control this file. Add, remove or swap any link. The app only ever recommends resource IDs from here, so the model cannot invent a dead link. Every URL was checked by hand on 2027-01-01.",
+  "resources": [
+    {
+      "id": "py-tutorial",
+      "title": "The Python Tutorial (official)",
+      "provider": "Python docs",
+      "url": "https://docs.python.org/3/tutorial/",
+      "skills": [
+        "python"
+      ],
+      "type": "docs",
+      "minutes": 300,
+      "note": "Chapters 1-9 only. Skip the rest until you need it."
+    },
+    {
+      "id": "py-fcc",
+      "title": "Scientific Computing with Python",
+      "provider": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+      "skills": [
+        "python"
+      ],
+      "type": "course",
+      "minutes": 900,
+      "note": "Hands-on with graded projects. Good if you prefer doing over reading."
+    },
+    {
+      "id": "git-book",
+      "title": "Pro Git (free book)",
+      "provider": "git-scm.com",
+      "url": "https://git-scm.com/book/en/v2",
+      "skills": [
+        "git-github"
+      ],
+      "type": "docs",
+      "minutes": 240,
+      "note": "Chapters 1-3 are enough to start. Chapter 7 for undoing mistakes."
+    },
+    {
+      "id": "gh-hello",
+      "title": "GitHub: Hello World",
+      "provider": "GitHub Docs",
+      "url": "https://docs.github.com/en/get-started/start-your-journey/hello-world",
+      "skills": [
+        "git-github"
+      ],
+      "type": "practice",
+      "minutes": 30,
+      "note": "20 minutes and you have a repo, a branch and a pull request."
+    },
+    {
+      "id": "sqlbolt",
+      "title": "SQLBolt: interactive SQL lessons",
+      "provider": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "skills": [
+        "sql"
+      ],
+      "type": "practice",
+      "minutes": 180,
+      "note": "In-browser exercises. Finish all 18 lessons."
+    },
+    {
+      "id": "mode-sql",
+      "title": "SQL Tutorial for Data Analysis",
+      "provider": "Mode",
+      "url": "https://mode.com/sql-tutorial/",
+      "skills": [
+        "sql",
+        "data-cleaning"
+      ],
+      "type": "course",
+      "minutes": 300,
+      "note": "Best free walkthrough of joins and aggregation."
+    },
+    {
+      "id": "pg-window",
+      "title": "PostgreSQL window functions",
+      "provider": "PostgreSQL docs",
+      "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+      "skills": [
+        "sql"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Window functions are the usual interview differentiator."
+    },
+    {
+      "id": "pandas-10min",
+      "title": "10 minutes to pandas",
+      "provider": "pandas docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+      "skills": [
+        "pandas",
+        "data-cleaning"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Read once, then keep it open while you work."
+    },
+    {
+      "id": "kaggle-pandas",
+      "title": "Pandas course",
+      "provider": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "skills": [
+        "pandas",
+        "data-cleaning"
+      ],
+      "type": "course",
+      "minutes": 240,
+      "note": "Notebooks you run yourself. Free, no setup."
+    },
+    {
+      "id": "numpy-beginner",
+      "title": "NumPy: absolute basics for beginners",
+      "provider": "NumPy docs",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "skills": [
+        "numpy"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Arrays, shapes, broadcasting. The three things that matter."
+    },
+    {
+      "id": "sk-getting-started",
+      "title": "Getting started with scikit-learn",
+      "provider": "scikit-learn docs",
+      "url": "https://scikit-learn.org/stable/getting_started.html",
+      "skills": [
+        "scikit-learn"
+      ],
+      "type": "docs",
+      "minutes": 120,
+      "note": "Fit, predict, evaluate. Follow the code as you read."
+    },
+    {
+      "id": "kaggle-intro-ml",
+      "title": "Intro to Machine Learning",
+      "provider": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "skills": [
+        "scikit-learn",
+        "evaluation"
+      ],
+      "type": "course",
+      "minutes": 300,
+      "note": "Your first real model with a validation score."
+    },
+    {
+      "id": "khan-stats",
+      "title": "Statistics and probability",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "skills": [
+        "statistics",
+        "ab-testing"
+      ],
+      "type": "course",
+      "minutes": 600,
+      "note": "Watch the sampling and significance sections first."
+    },
+    {
+      "id": "sk-model-eval",
+      "title": "Model evaluation guide",
+      "provider": "scikit-learn docs",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "skills": [
+        "evaluation"
+      ],
+      "type": "docs",
+      "minutes": 120,
+      "note": "Pick the metric before you train. This page tells you which."
+    },
+    {
+      "id": "sk-cv",
+      "title": "Cross-validation and leakage",
+      "provider": "scikit-learn docs",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "skills": [
+        "evaluation"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "The most common way beginners fool themselves."
+    },
+    {
+      "id": "gemini-quickstart",
+      "title": "Gemini API quickstart",
+      "provider": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs/quickstart",
+      "skills": [
+        "llm-apis"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Get a free API key and make your first call in 10 minutes."
+    },
+    {
+      "id": "gemini-structured",
+      "title": "Structured output (JSON mode)",
+      "provider": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs/structured-output",
+      "skills": [
+        "structured-output",
+        "llm-apis"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Schema in, JSON out. This is how the agent talks to itself."
+    },
+    {
+      "id": "gemini-prompting",
+      "title": "Prompt design strategies",
+      "provider": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+      "skills": [
+        "prompt-engineering"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Concrete patterns, not vibes."
+    },
+    {
+      "id": "gemini-embeddings",
+      "title": "Embeddings",
+      "provider": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs/embeddings",
+      "skills": [
+        "rag"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "What a vector is and how similarity search works."
+    },
+    {
+      "id": "pinecone-rag",
+      "title": "Retrieval-augmented generation",
+      "provider": "Pinecone Learn",
+      "url": "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "skills": [
+        "rag"
+      ],
+      "type": "course",
+      "minutes": 120,
+      "note": "Chunking, retrieval, grounding. Vendor blog but genuinely good."
+    },
+    {
+      "id": "openai-tools",
+      "title": "Function calling",
+      "provider": "OpenAI docs",
+      "url": "https://platform.openai.com/docs/guides/function-calling",
+      "skills": [
+        "agents",
+        "llm-apis"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "The mechanics are the same in every provider."
+    },
+    {
+      "id": "anthropic-agents",
+      "title": "Building effective agents",
+      "provider": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "skills": [
+        "agents"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Read this before you build an agent framework."
+    },
+    {
+      "id": "st-get-started",
+      "title": "Streamlit get started",
+      "provider": "Streamlit docs",
+      "url": "https://docs.streamlit.io/get-started",
+      "skills": [
+        "streamlit"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Widgets, layout, session state. Session state is the important one."
+    },
+    {
+      "id": "st-deploy",
+      "title": "Deploy an app to Community Cloud",
+      "provider": "Streamlit docs",
+      "url": "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app",
+      "skills": [
+        "streamlit",
+        "deployment"
+      ],
+      "type": "docs",
+      "minutes": 45,
+      "note": "Free hosting from a GitHub repo, including secrets."
+    },
+    {
+      "id": "fastapi-tutorial",
+      "title": "FastAPI tutorial",
+      "provider": "FastAPI docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "skills": [
+        "fastapi",
+        "rest-apis"
+      ],
+      "type": "docs",
+      "minutes": 240,
+      "note": "Follow it in order up to dependencies."
+    },
+    {
+      "id": "flask-tutorial",
+      "title": "Flask tutorial",
+      "provider": "Flask docs",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+      "skills": [
+        "fastapi",
+        "rest-apis"
+      ],
+      "type": "docs",
+      "minutes": 180,
+      "note": "Simpler than FastAPI; good for understanding what a web server does."
+    },
+    {
+      "id": "mdn-rest",
+      "title": "HTTP overview",
+      "provider": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "skills": [
+        "rest-apis"
+      ],
+      "type": "docs",
+      "minutes": 45,
+      "note": "Methods, status codes and headers in one page."
+    },
+    {
+      "id": "pytest-getting-started",
+      "title": "pytest: get started",
+      "provider": "pytest docs",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "skills": [
+        "pytest"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Write three tests for code you already wrote."
+    },
+    {
+      "id": "docker-start",
+      "title": "Docker get started",
+      "provider": "Docker docs",
+      "url": "https://docs.docker.com/get-started/",
+      "skills": [
+        "docker"
+      ],
+      "type": "course",
+      "minutes": 180,
+      "note": "Containerise one thing you built. That is enough for now."
+    },
+    {
+      "id": "pytorch-basics",
+      "title": "Learn the Basics",
+      "provider": "PyTorch tutorials",
+      "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+      "skills": [
+        "pytorch"
+      ],
+      "type": "course",
+      "minutes": 300,
+      "note": "Tensors, autograd, a training loop. Do not skip the loop."
+    },
+    {
+      "id": "mlflow",
+      "title": "MLflow quickstart",
+      "provider": "MLflow docs",
+      "url": "https://mlflow.org/docs/latest/getting-started/intro-quickstart/",
+      "skills": [
+        "mlops"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Track three experiments instead of three notebooks."
+    },
+    {
+      "id": "js-info",
+      "title": "The Modern JavaScript Tutorial",
+      "provider": "javascript.info",
+      "url": "https://javascript.info/",
+      "skills": [
+        "javascript"
+      ],
+      "type": "course",
+      "minutes": 600,
+      "note": "Parts 1-2. Do the exercises at the end of each chapter."
+    },
+    {
+      "id": "mdn-learn",
+      "title": "Learn web development",
+      "provider": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "skills": [
+        "html-css",
+        "javascript",
+        "responsive-design",
+        "accessibility"
+      ],
+      "type": "course",
+      "minutes": 900,
+      "note": "The structured path. Start with Core."
+    },
+    {
+      "id": "react-learn",
+      "title": "Learn React",
+      "provider": "react.dev",
+      "url": "https://react.dev/learn",
+      "skills": [
+        "react"
+      ],
+      "type": "course",
+      "minutes": 480,
+      "note": "Thinking in React, then state. Build the tic-tac-toe."
+    },
+    {
+      "id": "css-flexbox",
+      "title": "A complete guide to Flexbox",
+      "provider": "CSS-Tricks",
+      "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+      "skills": [
+        "html-css",
+        "responsive-design"
+      ],
+      "type": "docs",
+      "minutes": 45,
+      "note": "Bookmark it. You will use it weekly."
+    },
+    {
+      "id": "mdn-grid",
+      "title": "CSS grid layout",
+      "provider": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
+      "skills": [
+        "html-css",
+        "responsive-design"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Grid for page layout, flex for components."
+    },
+    {
+      "id": "devtools",
+      "title": "Chrome DevTools overview",
+      "provider": "Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/devtools/overview",
+      "skills": [
+        "browser-devtools"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Learn the Network and Console tabs first."
+    },
+    {
+      "id": "vercel-start",
+      "title": "Vercel: getting started",
+      "provider": "Vercel docs",
+      "url": "https://vercel.com/docs/getting-started-with-vercel",
+      "skills": [
+        "deployment"
+      ],
+      "type": "docs",
+      "minutes": 45,
+      "note": "Connect a repo, get a link. Free for personal projects."
+    },
+    {
+      "id": "matplotlib-tutorials",
+      "title": "Matplotlib tutorials",
+      "provider": "Matplotlib docs",
+      "url": "https://matplotlib.org/stable/tutorials/index.html",
+      "skills": [
+        "data-visualisation"
+      ],
+      "type": "docs",
+      "minutes": 120,
+      "note": "Enough to make a clean line and bar chart."
+    },
+    {
+      "id": "plotly-python",
+      "title": "Plotly Python",
+      "provider": "Plotly docs",
+      "url": "https://plotly.com/python/",
+      "skills": [
+        "data-visualisation"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Interactive charts for dashboards."
+    },
+    {
+      "id": "pbi-overview",
+      "title": "What is Power BI?",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview",
+      "skills": [
+        "power-bi"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Then build one dashboard from a CSV."
+    },
+    {
+      "id": "nng-research",
+      "title": "When to use which user research method",
+      "provider": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/which-ux-research-methods/",
+      "skills": [
+        "user-research"
+      ],
+      "type": "docs",
+      "minutes": 30,
+      "note": "A map of methods and when each one is worth the cost."
+    },
+    {
+      "id": "atlassian-prd",
+      "title": "Product requirements documents",
+      "provider": "Atlassian",
+      "url": "https://www.atlassian.com/agile/product-management/requirements",
+      "skills": [
+        "prd-writing"
+      ],
+      "type": "docs",
+      "minutes": 45,
+      "note": "A template you can copy and trim."
+    },
+    {
+      "id": "amplitude-analytics",
+      "title": "Product analytics: getting started",
+      "provider": "Amplitude",
+      "url": "https://amplitude.com/blog/product-analytics",
+      "skills": [
+        "product-analytics"
+      ],
+      "type": "docs",
+      "minutes": 90,
+      "note": "Funnels, retention, and the metrics that actually move."
+    },
+    {
+      "id": "evan-miller-ab",
+      "title": "A/B testing tools and explanation",
+      "provider": "Evan Miller",
+      "url": "https://www.evanmiller.org/ab-testing/",
+      "skills": [
+        "ab-testing"
+      ],
+      "type": "practice",
+      "minutes": 45,
+      "note": "Sample-size calculator plus the maths behind it."
+    },
+    {
+      "id": "figma-learn",
+      "title": "Figma help center",
+      "provider": "Figma",
+      "url": "https://help.figma.com/hc/en-us",
+      "skills": [
+        "figma"
+      ],
+      "type": "docs",
+      "minutes": 60,
+      "note": "Frames, auto layout, components. Skip the plugins."
+    }
+  ]
+}

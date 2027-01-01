@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "updated": "2027-01-01",
+  "note": "Role definitions and required skills are hand-written and fixed. The LLM never invents the role list, the skills or their weights; it only explains gaps and writes plan text on top of this file.",
+  "level_scale": {
+    "1": "Heard of it / can read it",
+    "2": "Can follow a tutorial with the docs open",
+    "3": "Can build a small thing with docs and some Googling",
+    "4": "Can build independently and debug my own errors",
+    "5": "Can design, review and teach it to someone else"
+  },
+  "roles": [
+    {
+      "id": "ai-engineer",
+      "title": "AI Engineer (entry level)",
+      "summary": "Builds products on top of LLM APIs: prompts, retrieval, evaluation and small deployed apps. The closest match to a student with Python basics.",
+      "aliases": ["ai engineer", "llm engineer", "genai engineer", "ai developer", "applied ai"],
+      "skills": [
+        {"id": "python", "name": "Python", "level": 4, "weight": 5, "why": "Every AI app you build is Python. Functions, dicts, files, errors, virtual environments."},
+        {"id": "git-github", "name": "Git & GitHub", "level": 3, "weight": 4, "why": "Hackathons and internships judge your repo history. Also how you undo mistakes safely."},
+        {"id": "llm-apis", "name": "LLM APIs", "level": 4, "weight": 5, "why": "Calling a model, handling keys, tokens, retries and cost. This is the core skill of the role."},
+        {"id": "prompt-engineering", "name": "Prompt engineering", "level": 3, "weight": 4, "why": "Getting reliable structured output instead of plausible-sounding text."},
+        {"id": "structured-output", "name": "Structured output (JSON)", "level": 3, "weight": 4, "why": "Agents need JSON they can parse, not paragraphs. Schema-first design, validation, repair."},
+        {"id": "rag", "name": "RAG & embeddings", "level": 3, "weight": 4, "why": "Most real products need the model to answer over your own documents."},
+        {"id": "sql", "name": "SQL", "level": 3, "weight": 3, "why": "Where the data lives. Also the most common interview filter."},
+        {"id": "pandas", "name": "pandas", "level": 3, "weight": 3, "why": "Loading, cleaning and inspecting evaluation data."},
+        {"id": "streamlit", "name": "Streamlit", "level": 2, "weight": 3, "why": "Fastest way to put a working AI app in front of someone who can click it."},
+        {"id": "evaluation", "name": "Evaluation & testing", "level": 3, "weight": 4, "why": "The difference between a demo and a product is knowing whether output is any good."},
+        {"id": "agents", "name": "Agent loops & tool calling", "level": 3, "weight": 4, "why": "State, tools, loops and guardrails. This is what the job title says."},
+        {"id": "deployment", "name": "Deployment", "level": 2, "weight": 3, "why": "A live link beats a localhost screenshot in every review."}
+      ],
+      "portfolio": [
+        "A RAG app that answers questions over your own college notes, with 10 test questions and a pass rate.",
+        "An agent that reads a JSON state file, decides the next action and writes the state back.",
+        "A deployed Streamlit app with a README that explains the trade-offs you made."
+      ]
+    },
+    {
+      "id": "ml-engineer",
+      "title": "Machine Learning Engineer (entry level)",
+      "summary": "Trains and ships models with scikit-learn and PyTorch. Needs stronger maths and evaluation than an AI engineer.",
+      "aliases": ["ml engineer", "machine learning engineer", "data scientist", "ml scientist"],
+      "skills": [
+        {"id": "python", "name": "Python", "level": 4, "weight": 5, "why": "Base language for everything below."},
+        {"id": "numpy", "name": "NumPy", "level": 3, "weight": 4, "why": "Arrays and vector maths. Every model input starts here."},
+        {"id": "pandas", "name": "pandas", "level": 4, "weight": 4, "why": "Real datasets are messy; most of the job is cleaning them."},
+        {"id": "statistics", "name": "Statistics", "level": 3, "weight": 4, "why": "Distributions, sampling and significance. Without it you cannot tell a real result from noise."},
+        {"id": "scikit-learn", "name": "scikit-learn", "level": 4, "weight": 5, "why": "The workhorse library for classical ML and your first paid work."},
+        {"id": "evaluation", "name": "Model evaluation", "level": 4, "weight": 5, "why": "Cross-validation, leakage, the right metric for the problem. This is where interviews go deep."},
+        {"id": "pytorch", "name": "PyTorch", "level": 3, "weight": 4, "why": "Deep learning standard. Needed for anything beyond tabular data."},
+        {"id": "sql", "name": "SQL", "level": 3, "weight": 3, "why": "Feature building and label pulls happen in SQL."},
+        {"id": "git-github", "name": "Git & GitHub", "level": 3, "weight": 3, "why": "Reproducible experiments live in version control."},
+        {"id": "mlops", "name": "MLOps basics", "level": 2, "weight": 3, "why": "Experiment tracking, model versioning and serving. What separates a notebook from a product."},
+        {"id": "docker", "name": "Docker", "level": 2, "weight": 3, "why": "Packaging a model so it runs the same way on someone else's machine."}
+      ],
+      "portfolio": [
+        "One end-to-end tabular project with proper validation and a clear metric.",
+        "One deep learning notebook reproduced from a paper or tutorial, with your own twist.",
+        "A model served behind an API with a small front end."
+      ]
+    },
+    {
+      "id": "data-analyst",
+      "title": "Data Analyst",
+      "summary": "Answers business questions with SQL, spreadsheets and dashboards. Fastest route to a first internship for a student.",
+      "aliases": ["data analyst", "business analyst", "analytics", "bi analyst"],
+      "skills": [
+        {"id": "sql", "name": "SQL", "level": 4, "weight": 5, "why": "The single most tested analyst skill. Joins, aggregation, window functions."},
+        {"id": "excel-sheets", "name": "Excel & Sheets", "level": 4, "weight": 4, "why": "Still where most business data is reviewed and shared."},
+        {"id": "data-cleaning", "name": "Data cleaning", "level": 3, "weight": 4, "why": "80% of the work: missing values, duplicates, wrong types, bad dates."},
+        {"id": "pandas", "name": "pandas", "level": 3, "weight": 3, "why": "Cleaning and reshaping larger datasets than a spreadsheet handles."},
+        {"id": "data-visualisation", "name": "Data visualisation", "level": 3, "weight": 4, "why": "A chart that answers the question beats a table nobody reads."},
+        {"id": "power-bi", "name": "Power BI or Looker Studio", "level": 3, "weight": 3, "why": "Dashboards are the deliverable most analyst roles ask for."},
+        {"id": "statistics", "name": "Statistics", "level": 3, "weight": 3, "why": "Enough to avoid claiming a difference that is just noise."},
+        {"id": "communication", "name": "Communication & storytelling", "level": 4, "weight": 4, "why": "The finding is worthless if the decision-maker does not understand it."},
+        {"id": "git-github", "name": "Git & GitHub", "level": 2, "weight": 2, "why": "Keeps your analysis scripts reviewable and shareable."}
+      ],
+      "portfolio": [
+        "A public dataset analysed end to end: question, cleaning, chart, recommendation.",
+        "A one-page dashboard with three questions it answers.",
+        "A written insight memo of one page, in plain language."
+      ]
+    },
+    {
+      "id": "backend-developer",
+      "title": "Backend Developer (Python)",
+      "summary": "Builds the APIs and data layer other people's apps talk to.",
+      "aliases": ["backend", "backend developer", "python developer", "server side"],
+      "skills": [
+        {"id": "python", "name": "Python", "level": 4, "weight": 5, "why": "Your main language."},
+        {"id": "fastapi", "name": "FastAPI or Flask", "level": 4, "weight": 5, "why": "How your code becomes something a front end can call."},
+        {"id": "rest-apis", "name": "REST API design", "level": 4, "weight": 4, "why": "Resources, status codes, pagination, versioning. The interface is the product."},
+        {"id": "sql", "name": "SQL", "level": 4, "weight": 4, "why": "Every backend reads and writes a database."},
+        {"id": "database-design", "name": "Database design", "level": 3, "weight": 4, "why": "Tables, keys, indexes and migrations. Bad schema decisions are expensive later."},
+        {"id": "git-github", "name": "Git & GitHub", "level": 3, "weight": 3, "why": "Branching and review are daily."},
+        {"id": "authentication", "name": "Authentication & security basics", "level": 3, "weight": 4, "why": "Hashing, sessions, tokens, input validation. Getting this wrong leaks user data."},
+        {"id": "pytest", "name": "Testing with pytest", "level": 3, "weight": 4, "why": "Tests are how you change code without breaking it."},
+        {"id": "docker", "name": "Docker", "level": 3, "weight": 3, "why": "Same environment everywhere, including production."},
+        {"id": "deployment", "name": "Deployment", "level": 3, "weight": 3, "why": "Logs, environment variables, health checks, rollback."}
+      ],
+      "portfolio": [
+        "A REST API with tests, auth and a README of endpoints.",
+        "A containerised service with a health check and one migration.",
+        "A small system design write-up of something you built."
+      ]
+    },
+    {
+      "id": "frontend-developer",
+      "title": "Frontend Developer",
+      "summary": "Builds the part users actually see and click.",
+      "aliases": ["frontend", "frontend developer", "react developer", "ui developer", "web developer"],
+      "skills": [
+        {"id": "html-css", "name": "HTML & CSS", "level": 4, "weight": 5, "why": "Structure and layout. Everything else sits on top."},
+        {"id": "javascript", "name": "JavaScript", "level": 4, "weight": 5, "why": "The language of the browser: state, events, async, fetch."},
+        {"id": "react", "name": "React", "level": 4, "weight": 5, "why": "Component thinking and state management, and what most job ads ask for."},
+        {"id": "responsive-design", "name": "Responsive design", "level": 3, "weight": 4, "why": "Most traffic is a phone. Flexbox, grid, breakpoints, real device testing."},
+        {"id": "rest-apis", "name": "Working with APIs", "level": 3, "weight": 4, "why": "Loading states, errors, caching, and what to show when the request fails."},
+        {"id": "git-github", "name": "Git & GitHub", "level": 3, "weight": 3, "why": "Pull requests and branches are the daily workflow."},
+        {"id": "browser-devtools", "name": "Browser DevTools", "level": 3, "weight": 3, "why": "Debugging layout, network and console errors without guessing."},
+        {"id": "deployment", "name": "Deployment (Vercel/Netlify)", "level": 3, "weight": 3, "why": "A link you can send is worth ten screenshots."},
+        {"id": "accessibility", "name": "Accessibility basics", "level": 2, "weight": 2, "why": "Semantic HTML, labels, contrast, keyboard use. Cheap to do, often skipped."}
+      ],
+      "portfolio": [
+        "Three small components rebuilt from real sites, in your own code.",
+        "A deployed single-page app that calls a public API and handles loading and error states.",
+        "A Lighthouse score you can show."
+      ]
+    },
+    {
+      "id": "product-manager",
+      "title": "Product Manager (technical, entry level)",
+      "summary": "Decides what to build and why, and writes it clearly enough for a team to execute.",
+      "aliases": ["product manager", "pm", "associate product manager", "apm", "product"],
+      "skills": [
+        {"id": "user-research", "name": "User research", "level": 3, "weight": 4, "why": "Interviews, problem discovery and separating what people say from what they do."},
+        {"id": "prd-writing", "name": "Writing PRDs & specs", "level": 4, "weight": 5, "why": "The main artefact of the job. Clear scope, edge cases, success metric."},
+        {"id": "roadmapping", "name": "Prioritisation & roadmapping", "level": 3, "weight": 4, "why": "Saying no with a reason. RICE or similar, applied honestly."},
+        {"id": "product-analytics", "name": "Product analytics", "level": 3, "weight": 4, "why": "Funnels, retention and activation. Opinions lose to numbers."},
+        {"id": "sql", "name": "SQL", "level": 2, "weight": 3, "why": "Pulling your own numbers instead of waiting on a queue."},
+        {"id": "ab-testing", "name": "A/B testing", "level": 3, "weight": 3, "why": "Hypothesis, sample size, and knowing when a result is not real."},
+        {"id": "figma", "name": "Wireframing (Figma)", "level": 2, "weight": 3, "why": "A rough screen makes a spec ten times clearer."},
+        {"id": "communication", "name": "Communication & stakeholder management", "level": 4, "weight": 5, "why": "You ship through other people."},
+        {"id": "llm-apis", "name": "AI product literacy", "level": 2, "weight": 3, "why": "Knowing what a model can and cannot do, and what it costs per call."}
+      ],
+      "portfolio": [
+        "A teardown of one product: what it does, for whom, and one change you would make with a metric.",
+        "A PRD for a feature you would actually ship, including edge cases.",
+        "A small user research study: five interviews and what you learned."
+      ]
+    }
+  ],
+  "extra_skills": [
+    {"id": "c-plus-plus", "name": "C++"},
+    {"id": "java", "name": "Java"},
+    {"id": "dsa", "name": "Data structures & algorithms"},
+    {"id": "linux", "name": "Linux / command line"},
+    {"id": "excel-sheets", "name": "Excel & Sheets"},
+    {"id": "communication", "name": "Communication & storytelling"},
+    {"id": "figma", "name": "Figma"},
+    {"id": "canva", "name": "Canva / design tools"},
+    {"id": "public-speaking", "name": "Public speaking"},
+    {"id": "writing", "name": "Writing / documentation"}
+  ]
+}
